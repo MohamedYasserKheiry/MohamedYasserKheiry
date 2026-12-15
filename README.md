@@ -1,132 +1,116 @@
-# 👋 Hey, I'm Yass Dev!
+# 👋 Hi, I'm Yass Dev!
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Developer;Mobile+App+Developer;Flutter+%26+React+Native;Building+Ideas+Into+Real+Products" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Developer;Mobile+Application+Developer;Flutter+%7C+React+Native;Always+Learning%2C+Always+Building" alt="Typing SVG" />
 
-### 🇲🇦 Moroccan Developer | 🇨🇳 Based in China
+### 🇲🇦 Moroccan Developer | 🇨🇳 Studying in China
 
-*Turning ideas into applications, one line of code at a time.*
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yassdevgames.netlify.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yassdevgames.netlify.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github)](https://github.com/YOUR_GITHUB_USERNAME)
-
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-```javascript
-const yass = {
-    name: "Yass Dev",
-    country: "Morocco 🇲🇦",
-    location: "China 🇨🇳",
-    education: "Hubei University of Economics",
-    role: "Software & Mobile App Developer",
+I'm a Moroccan software developer and undergraduate student at **Hubei University of Economics, China**.
 
-    interests: [
-        "Mobile App Development",
-        "Cross-Platform Development",
-        "Software Engineering",
-        "Building Real-World Projects"
-    ],
+I enjoy exploring technologies, developing software, and continuously improving my programming skills.
 
-    currentlyBuilding: "MoroHunt 🦌",
-
-    motto: "Think. Build. Improve. Repeat."
-};
-```
-
-- 🎓 Fourth-year undergraduate student in China.
-- 📱 Focused on building cross-platform mobile applications.
-- 💻 Enjoy developing practical projects and solving real-world problems.
-- 🌍 Interested in technology, software development, and innovation.
-- 🏆 Harvard CS50 certified.
-- 🚀 Always learning and building something new.
+- 🎓 Undergraduate student in China.
+- 💻 Interested in Software Development and Mobile Applications.
+- 📱 Focused on Flutter and React Native.
+- 🌍 Multilingual: Arabic, English, French, and Chinese.
+- 🏆 Recognized for outstanding academic performance.
+- 🚀 Always exploring new technologies and improving my skills.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack
 
-**Programming Languages**
+### Programming Languages
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,dart" />
+</p>
 
-**Mobile Development**
+### Frameworks & Development
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=flutter,react,expo,html,css" />
+</p>
 
-**Backend & Database**
+### Databases & Backend
 
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=supabase,firebase,sqlite" />
+</p>
 
-**Development Tools**
+### Tools & Platforms
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-FFFFFF?style=flat-square&logo=unity&logoColor=black)
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,windows,unity" />
+</p>
 
 ---
 
-## 🌟 Featured Projects
+## 🏆 Academic Achievements
 
-### 🦌 MoroHunt
+**Hubei University of Economics — International Students**
 
-A mobile application focused on the Moroccan hunting community.
+Recognized for outstanding academic performance:
 
-- Interactive maps and GPS tracking.
-- Hunting reserve boundaries and geospatial search.
-- Offline map support and location-based features.
-- Supabase backend integration.
-
-**Tech:** Flutter / React Native, Supabase, Maps & GPS.
-
----
-
-## 🏆 Certifications & Achievements
-
-- 🎓 Harvard CS50 – Introduction to Computer Science.
-- 🤖 1 Million Prompters – Dubai Future Foundation.
-- 🥇 University Academic Excellence – First Place (Twice).
-- 🥉 University Academic Excellence – Third Place.
+| Academic Year | Achievement |
+|:---|:---:|
+| 2023–2024 | 🥉 3rd Place |
+| 2024–2025 | 🥇 1st Place |
+| 2025–2026 | 🥇 1st Place |
 
 ---
 
-## 📊 GitHub Statistics
+## 📜 Certifications
+
+| Certification | Issuing Organization |
+|:---|:---|
+| JavaScript Algorithms and Data Structures (V9) | freeCodeCamp |
+| CS50: Introduction to Computer Science | Harvard University |
+| 1 Million Prompters | Dubai Future Foundation |
+
+🔗 [View my freeCodeCamp JavaScript Certificate](https://www.freecodecamp.org/certification/mohamedyasserkheiry/javascript-v9)
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
+## 🌐 Languages
+
+- 🇲🇦 Arabic
+- 🇬🇧 English
+- 🇫🇷 French
+- 🇨🇳 Chinese
+
+---
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Website-Visit_My_Portfolio-blue?style=for-the-badge&logo=googlechrome)](https://yassdevgames.netlify.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-black?style=for-the-badge&logo=github)](https://github.com/YOUR_GITHUB_USERNAME)
+### 💡 Keep Learning. Keep Creating. Keep Growing.
 
-**"Great things are built one commit at a time."** 🚀
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:9333EA&height=120&section=footer" />
 
 </div>
