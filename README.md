@@ -1,12 +1,12 @@
-# 👋 Hey, I'm Yass Dev!
+# 👋 Hey, I'm Mohamed Yasser Kheiry!
 
 <div align="center" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Developer;Mobile+Application+Developer;Flutter+%26+React+Native;Always+Learning+New+Technologies" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Science+Enthusiast;Software+Development+Student;Mobile+Application+Development;Flutter+%26+React+Native;Always+Learning+New+Technologies" alt="Typing SVG" />
 
-### 🇲🇦 Moroccan Developer | 🇨🇳 Based in China
+### 🎓 Undergraduate Student | 🇨🇳 Studying in China
 
-*Passionate about technology, software development, and building creative solutions.*
+*Passionate about technology, programming, and continuous learning.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yassdevgames.netlify.app)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
@@ -19,16 +19,15 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Yass Dev**, a Moroccan software developer and undergraduate student at **Hubei University of Economics, China**.
+Hello! I'm **Mohamed Yasser Kheiry**, an undergraduate student at **Hubei University of Economics, China**.
 
-I'm passionate about programming, mobile application development, and exploring new technologies. I enjoy learning, experimenting with different tools, and continuously improving my development skills.
+I'm interested in programming, mobile application development, and exploring new technologies. I enjoy learning, experimenting with different tools, and continuously improving my technical skills.
 
 - 🎓 Undergraduate student at Hubei University of Economics.
-- 🌍 Moroccan developer currently studying in China.
 - 📱 Interested in Mobile & Cross-Platform Development.
-- 💻 Working with Flutter, Dart, JavaScript, and React Native.
-- 🚀 Passionate about learning and software development.
-- 🏆 Recipient of multiple academic excellence awards.
+- 💻 Exploring Flutter, Dart, JavaScript, and React Native.
+- 🚀 Always learning and improving my programming skills.
+- 🏆 Recognized for outstanding academic performance.
 
 ---
 
@@ -87,14 +86,19 @@ class About extends Me {
       "Flutter",
       "React Native"
     ],
+    "Other Languages & Formats": [
+      "JSON",
+      "Bash",
+      "Markdown"
+    ],
     "Database & Backend": [
-      "Firebase",
       "SQLite",
       "Supabase"
     ],
     "Development Tools": [
       "Git",
       "VS Code",
+      "Linux"
     ],
     "Design Tools": [
       "Figma"
@@ -110,6 +114,7 @@ class About extends Me {
 <div align="center">
 
 ### Hubei University of Economics
+
 **Outstanding International Student Academic Rankings**
 
 <table>
