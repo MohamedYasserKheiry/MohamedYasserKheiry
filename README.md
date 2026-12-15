@@ -1,88 +1,116 @@
-# Hi, I'm Yasser 👋
+&#x20;\<div align="center">
 
-### Mobile Application Developer | Software Development Enthusiast
+# 👋 Hi, I'm Yasser
 
-I'm a Moroccan computer science student currently pursuing my Bachelor's degree at **Hubei University of Economics, China**.
+### 📱 Mobile Application Developer | Software Development Enthusiast
 
-I'm passionate about building mobile applications and exploring modern software technologies. My primary interests are cross-platform development, mobile application architecture, and the intersection of technology, innovation, and management.
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Mobile+Application+Development;Flutter+%26+Dart+Developer;Exploring+React+Native;Technology+%26+Innovation](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Mobile+Application+Development;Flutter+%26+Dart+Developer;Exploring+React+Native;Technology+%26+Innovation)" alt="Typing SVG" />
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Focus-Mobile%20Development-blue?style=for-the-badge](https://img.shields.io/badge/Focus-Mobile%20Development-blue?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Location-China-red?style=for-the-badge](https://img.shields.io/badge/Location-China-red?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Origin-Morocco-green?style=for-the-badge](https://img.shields.io/badge/Origin-Morocco-green?style=for-the-badge)" />
+\</p>
+
+\</div>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-- 🎓 Bachelor's student at Hubei University of Economics, China.
-- 📱 Focused on **Mobile Application Development**.
-- 🚀 Exploring cross-platform development with Flutter and React Native.
-- 💡 Interested in technology innovation and digital product development.
-- 🌍 Moroccan student with an international academic experience in China.
-- 📚 Always learning and improving my software development skills.
+Hello! I'm Yasser, a Moroccan undergraduate student at **Hubei University of Economics, China**.
+
+I'm passionate about software development, particularly mobile application development and cross-platform technologies.
+
+I enjoy learning new technologies, improving my programming skills, and understanding how technology can create practical digital solutions.
+
+- 🎓 Bachelor's student at Hubei University of Economics.
+- 📱 Focused on Mobile Application Development.
+- 💙 Working with Flutter and Dart.
+- ⚛️ Exploring React Native and modern JavaScript development.
+- 🌍 International academic experience in China.
+- 💡 Interested in Technology Innovation and Technology Management.
 
 ---
 
-## 🛠️ Technologies & Tools
+## 💻 Tech Stack & Tools
 
-### Mobile Development
-
-\<p>   \<img src="[https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" /> \</p>
-
-### Programming Languages
+### 📱 Mobile Development
 
 \<p>
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,dart,react](https://skillicons.dev/icons?i=flutter,dart,react)" />
 \</p>
 
-### Tools & Platforms
+### 🌐 Programming Languages
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=javascript,java,python,c,cpp](https://skillicons.dev/icons?i=javascript,java,python,c,cpp)" /> \</p>
+
+### 🛠️ Tools & Technologies
 
 \<p>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge\&logo=supabase\&logoColor=white)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,supabase](https://skillicons.dev/icons?i=git,github,vscode,supabase)" />
 \</p>
+
+---
+
+## 📚 Currently Learning & Exploring
+
+- React Native and cross-platform application development.
+- Modern JavaScript development.
+- Mobile application architecture and development practices.
+- Technology innovation and digital product management.
 
 ---
 
 ## 🏆 Academic Achievements
 
-- 🥇 First Place – International Students Academic Ranking.
-- 🥇 First Place – International Students Academic Ranking.
-- 🥉 Third Place – International Students Academic Ranking.
+Recognized for academic performance at Hubei University of Economics, China.
 
-Recognized for academic performance at Hubei University of Economics.
+- 🥇 **First Place** – International Students Academic Ranking.
+- 🥇 **First Place** – International Students Academic Ranking.
+- 🥉 **Third Place** – International Students Academic Ranking.
+
+Three academic distinctions received during my university studies.
 
 ---
 
 ## 📜 Certifications
 
-- **CS50: Introduction to Computer Science** – Harvard University.
-- **1 Million Prompters** – Dubai Future Foundation.
+- 🎓 **CS50: Introduction to Computer Science** – Harvard University.
+- 🤖 **1 Million Prompters** – Dubai Future Foundation.
 
 ---
 
-## 🌱 Interests
+## 🌍 Languages
 
-- Mobile Application Development
-- Cross-Platform Technologies
-- Software Engineering
-- Technology Innovation
-- Digital Product Development
+- Arabic – Native
+- English
+- French
+- Chinese
+
+---
+
+## 🎯 Beyond Coding
+
+Beyond programming, I'm interested in the broader role of technology in business and society.
+
+My interests include:
+
 - Technology Management
+- Innovation Management
+- Digital Transformation
+- Mobile Technologies
+- Digital Product Development
 
 ---
 
-## 📊 GitHub Statistics
+\<div align="center">
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+### 💬 A Little About My Journey
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
+*"Keep learning, keep building, and keep moving forward."*
 
----
-
-## 🤝 Connect With Me
+\<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=blue](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&style=flat-square\&color=blue)" alt="Profile views" />
 
 \<p>
 &#x20; \<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">
@@ -90,8 +118,4 @@ Recognized for academic performance at Hubei University of Economics.
 &#x20; \</a>
 \</p>
 
----
-
-\<p align="center">
-&#x20; \<i>Building skills, exploring technology, and growing one step at a time.\</i>
-\</p>
+\</div>
