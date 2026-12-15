@@ -68,11 +68,8 @@ I'm passionate about programming, mobile application development, and exploring 
 ![VS Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=flat&logo=visual%20studio%20code&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-### Design & Creative Tools
+### Design & UI Tools
 
-![Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat&logo=Adobe%20Photoshop&logoColor=black)
-![Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF?style=flat&logo=Adobe%20Lightroom&logoColor=white)
-![GIMP](https://img.shields.io/badge/GIMP-5C5543?style=flat&logo=gimp&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
 ```dart
@@ -88,9 +85,7 @@ class About extends Me {
     ],
     "Mobile & Web": [
       "Flutter",
-      "React Native",
-      "HTML",
-      "CSS"
+      "React Native"
     ],
     "Database & Backend": [
       "Firebase",
@@ -100,13 +95,8 @@ class About extends Me {
     "Development Tools": [
       "Git",
       "VS Code",
-      "Android Studio",
-      "Unity"
     ],
     "Design Tools": [
-      "Photoshop",
-      "Lightroom",
-      "GIMP",
       "Figma"
     ]
   };
