@@ -45,16 +45,10 @@ I'm interested in programming, mobile application development, and exploring new
 ![Python](https://img.shields.io/badge/Python-FFD43B?style=flat&logo=python&logoColor=darkgreen)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
 
-### Mobile & Web Development
+### Mobile
 
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-
-### Other Languages & Formats
-
-![JSON](https://img.shields.io/badge/JSON-5E5C5C?style=flat&logo=json&logoColor=white)
-![Bash](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=flat&logo=GNU%20Bash&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white)
 
 ### Databases & Backend
 
@@ -65,7 +59,6 @@ I'm interested in programming, mobile application development, and exploring new
 
 ![Git](https://img.shields.io/badge/GIT-E44C30?style=flat&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=flat&logo=visual%20studio%20code&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
 ### Design & UI Tools
 
@@ -82,14 +75,9 @@ class About extends Me {
       "Python",
       "JavaScript"
     ],
-    "Mobile & Web": [
+    "Mobile": [
       "Flutter",
       "React Native"
-    ],
-    "Other Languages & Formats": [
-      "JSON",
-      "Bash",
-      "Markdown"
     ],
     "Database & Backend": [
       "SQLite",
@@ -98,7 +86,6 @@ class About extends Me {
     "Development Tools": [
       "Git",
       "VS Code",
-      "Linux"
     ],
     "Design Tools": [
       "Figma"
